@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankFlow | Tu Wallet Digital</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary-dark shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Bank<span class="text-info">Flow</span></a>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7 text-center text-lg-start">
+                <h1 class="display-4 fw-bold lh-1 mb-3 text-navy">Gestiona tu dinero con inteligencia.</h1>
+                <p class="col-lg-10 fs-5 text-muted">Bienvenido a tu banca digital. Accede a tu cuenta para realizar transferencias, pagar servicios y revisar tus inversiones en tiempo real.</p>
+                <div class="d-grid gap-2 d-md-flex justify-content-md-start mb-4 mb-lg-3">
+                    <button type="button" class="btn btn-outline-primary btn-lg px-4">Saber más</button>
+                </div>
+            </div>
+
+            <div class="col-md-10 mx-auto col-lg-5">
+                <form id="loginForm" class="p-4 p-md-5 border rounded-3 bg-white shadow">
+                    <h3 class="text-center mb-4">Iniciar Sesión</h3>
+                    
+                    <div class="form-floating mb-3">
+                        <input type="text" class="form-control" id="userInput" placeholder="Usuario">
+                        <label for="userInput">Usuario o RUT</label>
+                        <small class="text-danger error-msg" id="userError"></small>
+                    </div>
+
+                    <div class="form-floating mb-3">
+                        <input type="password" class="form-control" id="passInput" placeholder="Contraseña">
+                        <label for="passInput">Contraseña</label>
+                        <small class="text-danger error-msg" id="passError"></small>
+                    </div>
+
+                    <button class="w-100 btn btn-lg btn-primary mb-3" type="submit">Ingresar</button>
+                    <hr class="my-4">
+                    <small class="text-muted text-center d-block">¿Olvidaste tus datos? <a href="#">Recuperar aquí</a></small>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

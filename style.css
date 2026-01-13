@@ -1,0 +1,33 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.bg-primary-dark {
+    background-color: #0a2540; /* Azul clásico bancario */
+}
+
+.text-navy {
+    color: #0a2540;
+}
+
+.btn-primary {
+    background-color: #0061ff;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0052d4;
+    transform: translateY(-1px);
+}
+
+.error-msg {
+    display: none;
+    font-size: 0.85rem;
+}
+
+.form-control:focus {
+    border-color: #0061ff;
+    box-shadow: 0 0 0 0.25rem rgba(0, 97, 255, 0.25);
+}
