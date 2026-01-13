@@ -28,7 +28,7 @@ $(document).ready(function() {
 
         // Si todo está correcto
         if (isValid) {
-            alert("Validación exitosa. Conectando al servidor...");
+            alert("Validación exitosa. Conectando al administrador de servicios...");
             // Aquí iría tu llamada AJAX para el login real
         }
     });
